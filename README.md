@@ -1,12 +1,31 @@
-# React + Vite
+# 📸 Picsum Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React app that fetches and displays random images from the [Picsum Photos API](https://picsum.photos/).  
+Built using **React**, **Axios**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 📷 Fetches random photos using the Picsum API  
+- 🔁 Pagination with Next / Prev buttons  
+- 🧭 Disabled “Prev” button on first page  
+- 💡 Loading indicator while fetching data  
+- 📱 Responsive card grid layout  
+- 🎨 Styled with Tailwind CSS  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧩 Tech Stack
+
+- **React** (Vite setup)
+- **Axios** for API requests  
+- **Tailwind CSS** for styling  
+
+---
+
+## 📦 Installation
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/yourusername/picsum-gallery.git
