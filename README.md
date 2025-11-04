@@ -1,31 +1,31 @@
-# 📸 Picsum Gallery
+# 🎨 React Gallery Project
 
-A simple React app that fetches and displays random images from the [Picsum Photos API](https://picsum.photos/).  
-Built using **React**, **Axios**, and **Tailwind CSS**.
+A responsive image gallery built with **React**, **Axios**, and **Tailwind CSS**, fetching images from the [Picsum Photos API](https://picsum.photos/).
 
 ---
 
 ## 🚀 Features
 
-- 📷 Fetches random photos using the Picsum API  
-- 🔁 Pagination with Next / Prev buttons  
-- 🧭 Disabled “Prev” button on first page  
-- 💡 Loading indicator while fetching data  
-- 📱 Responsive card grid layout  
-- 🎨 Styled with Tailwind CSS  
+- 🖼️ Fetches random images using the Picsum API  
+- 🔁 Pagination with **Next** and **Prev** buttons  
+- 🚫 **Prev** button is disabled on the first page  
+- ⏳ Shows a “Loading...” indicator while fetching  
+- 💻 Responsive grid layout  
+- 🎨 Styled cleanly with Tailwind CSS  
 
 ---
 
 ## 🧩 Tech Stack
 
-- **React** (Vite setup)
-- **Axios** for API requests  
-- **Tailwind CSS** for styling  
+- **React (Vite)**
+- **Axios** – for API calls  
+- **Tailwind CSS** – for styling  
 
 ---
 
-## 📦 Installation
+## ⚙️ Installation
 
-1. **Clone the repo**
+1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/picsum-gallery.git
+   git clone https://github.com/yourusername/react-gallery_project.git
+
